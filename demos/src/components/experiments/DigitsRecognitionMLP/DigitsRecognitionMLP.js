@@ -26,12 +26,12 @@ const experimentName = 'Digits Recognition (MLP)';
 const experimentDescription = 'Hand-written digits recognition using Multilayer Perceptron (MLP)';
 const notebookUrl = `${ML_EXPERIMENTS_GITHUB_NOTEBOOKS_URL}/digits_recognition_mlp/digits_recognition_mlp.ipynb`;
 
+const modelPath = `${ML_EXPERIMENTS_DEMO_MODELS_PATH}/digits_recognition_mlp/model.json`;
+
 const canvasWidth = 200;
 const canvasHeight = 200;
 const oneHotBarWidth = 200;
 const oneHotBarHeight = 90;
-
-const modelPath = `${ML_EXPERIMENTS_DEMO_MODELS_PATH}/digits_recognition_mlp/model.json`;
 
 const useStyles = makeStyles(() => ({
   paper: {
