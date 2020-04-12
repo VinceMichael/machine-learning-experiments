@@ -24,7 +24,7 @@ const useLayersModel = (props: UseLayersModelProps): UseLayersModelOutput => {
     if (warmup && model && !modelIsWarm) {
       const inputShapeWithNulls = model.input.shape;
       const inputShape = inputShapeWithNulls.map((dimension) => {
-        if (dimension === null) {
+        if (dimension === null || dimension === -1) {
           return 1;
         }
         return dimension;
